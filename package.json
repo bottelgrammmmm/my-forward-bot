@@ -1,0 +1,12 @@
+{
+  "name": "telegram-forwarder",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+  "node-telegram-bot-api": "^0.66.1",
+  "pg": "^8.11.3"
+}
+}
